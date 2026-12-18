@@ -35,4 +35,4 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-The frontend reads the backend base URL from `NEXT_PUBLIC_API_URL` (the `/api` suffix is appended in code).
+The frontend reads the backend base URL from `NEXT_PUBLIC_API_URL` (the `/api` suffix is appended in code, so the variable must not include it).
